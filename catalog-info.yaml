@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: vinci
+  title: Vinci
+  description: >-
+    A school-management platform built on Next.js 15 App Router and Payload
+    CMS 3 over PostgreSQL. Not deployed here and nothing depends on it.
+  annotations:
+    github.com/project-slug: dop-amine/vinci
+    dop-amine.com/tier: '3'
+spec:
+  type: site
+  lifecycle: experimental
+  owner: dop-amine
