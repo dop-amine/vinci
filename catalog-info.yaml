@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: vinci
+  title: Vinci
+  description: >-
+    A school-management platform on Next.js 15 App Router and Payload CMS 3
+    over PostgreSQL. Abandoned since August 2025 — it deploys nowhere and
+    nothing depends on it. Catalogued as dead rather than omitted, so its
+    absence is never mistaken for an oversight.
+  annotations:
+    github.com/project-slug: dop-amine/vinci
+    dop-amine.com/tier: '3'
+spec:
+  type: site
+  lifecycle: deprecated
+  owner: dop-amine
